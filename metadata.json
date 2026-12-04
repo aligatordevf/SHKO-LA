@@ -1,0 +1,6 @@
+{
+  "name": "ШКО-ЛА",
+  "description": "Электронный дневник ШКО-ЛА для Сетевого города: расписание, оценки и домашние задания",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
